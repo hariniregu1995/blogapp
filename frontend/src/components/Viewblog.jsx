@@ -25,7 +25,7 @@ const Viewblog = () => {
     
   const[data,setData]=useState([]);
   useEffect(()=>{
-    axios.get("http://localhost:3000/api").then((res)=>{
+    axios.get("/api").then((res)=>{
       setData(res.data);
     }).catch((err)=>{
       console.log(err);

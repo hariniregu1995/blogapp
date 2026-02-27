@@ -17,7 +17,7 @@ const[blog,setBlog]=useState({
     });
   };
    const handleSubmit = () => {
-    axios.post('http://localhost:3000/api/add', blog)
+    axios.post('/api/add', blog)
       .then(() => {
         alert('Blog added successfully');
         setBlog({ name: '', description: '', author: '' });
